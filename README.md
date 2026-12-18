@@ -106,7 +106,7 @@ installed by `rosdep`.
 
 ```bash
 mkdir -p ~/gopro_ws/src && cd ~/gopro_ws/src
-git clone https://github.com/AutonomousFieldRoboticsLab/gopro_ros2.git
+git clone https://github.com/AutonomousFieldRoboticsLab/gopro_ros.git
 cd ~/gopro_ws
 rosdep install --from-paths src --ignore-src -y
 colcon build --packages-select gopro_ros
@@ -117,7 +117,7 @@ source install/setup.bash
 
 ```bash
 mkdir -p ~/gopro_ws/src && cd ~/gopro_ws/src
-git clone https://github.com/AutonomousFieldRoboticsLab/gopro_ros2.git
+git clone https://github.com/AutonomousFieldRoboticsLab/gopro_ros.git
 cd ~/gopro_ws
 rosdep install --from-paths src --ignore-src -y
 catkin_make
